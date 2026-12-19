@@ -1,0 +1,21 @@
+{
+  "name": "expo-ui-web-checkbox-label-wrap",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "@expo/ui": "~59.0.4",
+    "expo": "~59.0.0",
+    "expo-status-bar": "~59.0.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "0.89.1",
+    "react-native-web": "0.22.0"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
